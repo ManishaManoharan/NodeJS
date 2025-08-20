@@ -1,0 +1,16 @@
+function calculateBill(price, quantity) {
+  return price * quantity;
+}
+
+
+function applyDiscount(total, discountPercent) {
+  let discount = (total * discountPercent) / 100;
+  return total - discount;
+}
+
+
+let bill = calculateBill(200, 3);  
+let finalAmount = applyDiscount(bill, 10); 
+
+console.log("Total Bill (without discount):", bill);
+console.log("Final Amount (after discount):", finalAmount);
